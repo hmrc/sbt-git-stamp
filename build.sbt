@@ -6,11 +6,11 @@ lazy val root = Project("sbt-git-stamp", file("."))
     majorVersion        := 6,
     isPublicArtefact    := true,
     organization        := "uk.gov.hmrc",
-    scalaVersion        := "2.12.20",
+    scalaVersion        := "2.12.21",
     libraryDependencies ++=
       Seq(
-        "org.eclipse.jgit"       %  "org.eclipse.jgit"   % "6.10.0.202406032230-r", // 7.x requires all client to be on Java 21
-        "org.scalatest"          %% "scalatest"          % "3.2.17"                % Test,
+        "org.eclipse.jgit"       %  "org.eclipse.jgit"   % "6.10.1.202505221210-r", // 7.x requires all client to be on Java 21
+        "org.scalatest"          %% "scalatest"          % "3.2.20"                % Test,
         "com.vladsch.flexmark"   %  "flexmark-all"       % "0.64.8"                % Test
       )
   )
